@@ -1,13 +1,13 @@
 # LunarEirLander
 
-I used the course simulator to study whether a classifier could learn to land by copying recorded actions. A small detail mattered when connecting the two. The simulator sends eight numbers at a time, and swapping two of them would still give the model an input of the right size.
+I trained a classifier to choose the lander’s next move from eight readings in the course simulator. Those readings have to arrive in the same order as the training data. Swapping two would change what the model sees without changing the size of its input.
 
 The [input check](check_example.py) passes the numbers 0 to 7 through the agent and checks that they come out in order. To try a landing, you’ll need the course files and a trained classifier.
 
 ## Notebook guide
 
-- [LunarEirLanderStateVectorClassifierTrainingTEMPLATE](notebooks/LunarEirLanderStateVectorClassifierTrainingTEMPLATE.ipynb)
-- [LunarEirLanderVectorStateClassifierAgentTEMPLATE](notebooks/LunarEirLanderVectorStateClassifierAgentTEMPLATE.ipynb)
+- [Training the classifier on recorded flights](notebooks/LunarEirLanderStateVectorClassifierTrainingTEMPLATE.ipynb)
+- [Using the classifier in the simulator](notebooks/LunarEirLanderVectorStateClassifierAgentTEMPLATE.ipynb)
 
 ## Running the notebooks
 
